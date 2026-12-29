@@ -174,6 +174,6 @@ This is an independent fan preservation project and is not affiliated with or en
 
 ## Disclaimer
 
-This is an independent fan preservation project and is not affiliated with or endorsed by Sony, THQ, or Pipeworks. No copyrighted game files are included. Licensed under the [MIT License](LICENSE). Not approved by PSNProfiles.com.
+This is an independent fan preservation project and is not affiliated with or endorsed by Sony, THQ, or Pipeworks. Licensed under the [MIT License](LICENSE). Not approved by PSNProfiles.com.
 
 
